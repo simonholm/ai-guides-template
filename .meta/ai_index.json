@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "guides": {
+    "agent": "AGENT_GUIDE.md",
+    "prompts": "PROMPT_GUIDE.md"
+  },
+  "last_updated": "2025-11-07",
+  "policy": {
+    "default_mode": "read-only",
+    "require_review": true,
+    "history_path": ".meta/agent-history/"
+  },
+  "agents_supported": ["copilot", "claude", "codex"]
+}
