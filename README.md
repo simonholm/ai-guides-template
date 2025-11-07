@@ -1,3 +1,5 @@
+![AI Guides Verified](https://img.shields.io/badge/AI%20Guides-Verified%20%E2%9C%85-blue?style=flat-square)
+
 # AI Guides Template
 
 Lightweight, reproducible framework for managing AI-assisted workflows.
